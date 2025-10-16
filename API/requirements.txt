@@ -1,0 +1,25 @@
+# TraviqueBackend/api/requirements.txt
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# For Llama3 integration (choose based on your setup)
+# Option 1: Transformers (for local model loading)
+# torch>=2.0.0
+# transformers>=4.35.0
+# accelerate>=0.24.0
+
+# Option 2: Ollama client (if using Ollama)
+# ollama>=0.1.0
+
+# Option 3: vLLM (for high-performance inference)
+# vllm>=0.2.0
+
+# Option 4: llama-cpp-python (for CPU inference)
+# llama-cpp-python>=0.2.0
+
+# Additional utilities
+requests>=2.31.0
+aiofiles>=23.2.1
+aiohttp>=3.9.0
